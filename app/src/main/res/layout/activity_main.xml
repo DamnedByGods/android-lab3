@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="#F8FAFC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Лабораторная №6–7 (Часть А): Стандартные жесты"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выполните касание, двойной тап, долгое нажатие, прокрутку или смахивание (Fling) в области ниже:"
+        android:textSize="13sp"
+        android:textColor="#475569"
+        android:paddingBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnOpenCustomGestures"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:text="Перейти к Части В: Свои жесты и «Угадайка» →"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvGestureEvent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#EFF6FF"
+        android:padding="16dp"
+        android:text="Ожидание стандартного жеста..."
+        android:textColor="#0F172A"
+        android:textSize="15sp"
+        android:fontFamily="monospace" />
+</LinearLayout>
