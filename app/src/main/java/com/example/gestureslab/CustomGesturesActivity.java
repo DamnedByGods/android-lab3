@@ -128,7 +128,6 @@ public class CustomGesturesActivity extends AppCompatActivity
     private void updateStatusText(String lastAction) {
         String numStr = currentNumber.length() == 0 ? "[пусто]" : currentNumber.toString();
         int totalGestures = gLib.getGestureEntries().size();
-        tvRecognizedResult.setText("Число: " + numStr + " | Жестов в базе: " + totalGestures + "
-(" + lastAction + ")");
+        tvRecognizedResult.setText("Число: " + numStr + " | Жестов в базе: " + totalGestures + "\n(" + lastAction + ")");
     }
 }
